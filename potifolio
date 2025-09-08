@@ -1,51 +1,61 @@
-# Olá, eu sou o Sidney! 👋
+<!-- Banner (opcional, crie um com Canva ou use imagem livre) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d6efd,100:6610f2&height=180&section=header&text=Olá!%20Eu%20sou%20o%20Sidney%20Rezende%20👋&fontSize=28&fontColor=fff&animation=twinkling" />
 
-Profissional de TI com **+10 anos** em **infraestrutura**, **montagem**, **redes** e **suporte a usuário**. Atualmente ampliando habilidades em desenvolvimento (HTML, Python, TypeScript/Ionic) e segurança.
+## 💻 Sobre mim
+Sou **profissional de TI** com mais de **10 anos de experiência** em **infraestrutura, redes, suporte a usuário e montagem**.  
+Atualmente em transição para **desenvolvimento web e mobile** (HTML, CSS, Python, TypeScript/Ionic) e segurança da informação.
 
 📍 Mealhada, Portugal  
 🔗 [LinkedIn](https://www.linkedin.com/in/sidney-r-78336071) • [DIO](https://www.dio.me/users/sidneycavachine) • [Instagram](https://www.instagram.com/agenciacriativa1)
 
 ---
 
-## 🔧 Tecnologias & Ferramentas
-- **Infra/Redes:** Windows Server, Active Directory, DNS/DHCP, TCP/IP, Mikrotik, VMware/VirtualBox
-- **Suporte:** ITIL básico, atendimento N1/N2, gestão de tickets
-- **Dev:** HTML, CSS, JavaScript/TypeScript, Python, Ionic/Angular, Docker básico, Git/GitHub
+## 🚀 Tech Stack
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+
+</div>
 
 ---
 
-## 🚀 Projetos em Destaque
+## 📌 Projetos em Destaque
 
-> Clique para ver os repositórios — exemplos reais do meu GitHub.
-
-- **Freelance Platform** – Plataforma open-source para freelancers *(conceito/protótipo)*  
-  Repo: [`freelance-platform`](https://github.com/SidneyRezende/freelance-platform)
-
-- **Desenvolvendo sua Primeira API com FastAPI, Python e Docker** – desafio DIO  
-  Repo: [`Desenvolvendo-sua-Primeira-API-com-FastAPI-Python-e-Docker`](https://github.com/SidneyRezende/Desenvolvendo-sua-Primeira-API-com-FastAPI-Python-e-Docker)
-
-- **Pokedex (Ionic/TypeScript)** – app mobile de exemplo  
-  Repo: [`dio-ionic-pokedex`](https://github.com/SidneyRezende/dio-ionic-pokedex)
-
-- **Primeiros Passos com HTML** – fundamentos de HTML e semântica  
-  Repo: [`Primeiros-Passos-com-HTML`](https://github.com/SidneyRezende/Primeiros-Passos-com-HTML)
-
-- **Cálculo de Energia** – script simples de cálculo de consumo  
-  Repo: [`calculeenergia`](https://github.com/SidneyRezende/calculeenergia)
+- 🎯 [**Freelance Platform**](https://github.com/SidneyRezende/freelance-platform) – Plataforma open-source para freelancers *(conceito/protótipo)*  
+- 🐍 [**API com FastAPI, Python e Docker**](https://github.com/SidneyRezende/Desenvolvendo-sua-Primeira-API-com-FastAPI-Python-e-Docker) – desafio da DIO  
+- 📱 [**Pokedex (Ionic/TypeScript)**](https://github.com/SidneyRezende/dio-ionic-pokedex) – app mobile de exemplo  
+- 🌐 [**Primeiros Passos com HTML**](https://github.com/SidneyRezende/Primeiros-Passos-com-HTML) – fundamentos e semântica  
+- ⚡ [**Cálculo de Energia**](https://github.com/SidneyRezende/calculeenergia) – script simples de consumo  
 
 ---
 
-## 🏆 Contribuições e Aprendizados
-- Labs e desafios da **Digital Innovation One (DIO)**: open-source, APIs, front-end.
-- Foco atual: **boas práticas**, **documentação** e **testes**.
+## 📊 Estatísticas
+
+<div align="center">
+
+![Sidney GitHub stats](https://github-readme-stats.vercel.app/api?username=SidneyRezende&show_icons=true&theme=tokyonight&hide_border=true)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SidneyRezende&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
 
 ---
 
 ## 📫 Contato
-Fique à vontade para abrir uma *issue* nos repositórios ou falar pelo [LinkedIn](https://www.linkedin.com/in/sidney-r-78336071).
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/sidney-r-78336071)  
+- 🧑‍💻 [DIO](https://www.dio.me/users/sidneycavachine)  
+- 📷 [Instagram](https://www.instagram.com/agenciacriativa1)  
 
 ---
 
-### 💡 Dica
-Este README é o cartão de visita do perfil. Atualizo com novos projetos e certificações.
-
+<!-- Rodapé -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d6efd,100:6610f2&height=120&section=footer" />
